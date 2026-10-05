@@ -31,11 +31,25 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
 .env*.local
+!.env.example
 
 # typescript
 *.tsbuildinfo
 
+# Build outputs & binaries
+*.apk
+*.aab
+app-release.apk
+
+# Temporary files
+_screenshot.png
+_ui.xml
+
+# Android
+local.properties
+.cxx/
+
 # generated native folders
 /ios
-/android
